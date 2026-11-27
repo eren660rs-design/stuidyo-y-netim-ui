@@ -1,1 +1,0 @@
-# studyo-yonetim-paneli
